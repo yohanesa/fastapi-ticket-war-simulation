@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ticket Checkout</title>
+    <link rel="stylesheet" href="{{ url_for('static',path='css/app.css') }}" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>Checkout access granted</h1>
+      <p>Admission cookie validated by the ticket server.</p>
+      <p class="muted">Queue reference: <code>{{ queue_id }}</code></p>
+      <p>This is a simulated checkout. No ticket is purchased.</p>
+      <button id="finish" type="button">Complete simulated checkout</button>
+      <p id="result" class="muted" aria-live="polite"></p>
+      <button id="rejoin" type="button" hidden>Rejoin waiting room</button>
+    </main>
+    <script src="{{ url_for('static',path='js/checkout.js') }}" defer></script>
+  </body>
+</html>
